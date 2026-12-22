@@ -88,15 +88,7 @@ Search Console이 발급한 공개 소유권 확인 태그를 공통 레이아�
 
 [Google 다국어 페이지 안내](https://developers.google.com/search/docs/specialty/international/localized-versions) · [사용자에게 도움이 되는 콘텐츠](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
-### Google AdSense
-
-공통 레이아웃에는 게시자 `pub-9152190009267204`의 확인 메타 태그만 넣습니다. `/ads.txt`에서도 같은 게시자를 확인할 수 있습니다. 광고 코드는 본문을 서버에서 표시하는 `/ko/guide`, `/en/guide`에서만 불러옵니다. 검색·지도, 개인정보 안내, 오류 화면에는 광고 코드를 넣지 않습니다. 개발 서버와 Vercel Preview에서도 불러오지 않으며, `ADSENSE_ENABLED=false`로 설정하고 다시 배포하면 광고를 끕니다.
-
-애드센스의 사이트 목록에 `neartrip-one.vercel.app`을 등록하고 배포 후 소유권 확인과 검토 요청을 완료합니다. 승인 후 사이트의 자동 광고를 켜야 광고가 표시됩니다. 가이드에서 광고 미리보기를 확인하고, 검색·지도와 개인정보 안내 경로는 자동 광고에서 제외합니다. 로딩 화면만 수집되지 않도록 첫 화면의 공개 설정을 서버에서 전달하고 가이드 요약도 서버에서 표시합니다. `/robots.txt`와 `/sitemap.xml`에서 공개 콘텐츠 경로를 안내합니다. 최종 승인 여부는 Google의 재검토 결과로 확인합니다.
-
-개인정보처리방침은 `/ko/privacy`와 `/en/privacy`에 있으며 사용법 창에서 열 수 있습니다. 유럽 경제 지역·영국·스위스 방문자의 광고 동의는 애드센스의 '개인 정보 보호 및 메시지'에서 Google 인증 동의 메시지를 설정합니다.
-
-[사이트 연결 안내](https://support.google.com/adsense/answer/7584263?hl=ko) · [ads.txt 안내](https://support.google.com/adsense/answer/12171612?hl=ko) · [광고 쿠키 필수 안내](https://support.google.com/adsense/answer/1348695?hl=ko)
+개인정보처리방침은 `/ko/privacy`와 `/en/privacy`에 있으며 사용법 창에서 열 수 있습니다.
 
 ### 검증과 배포
 

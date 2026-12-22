@@ -26,10 +26,6 @@ export default async function GuidePage({ params }: PageProps<'/[locale]/guide'>
   if (!isLocale(locale)) notFound();
   const copy = travelGuide[locale];
   const labels = guideLabels[locale];
-  const adsEnabled =
-    process.env.NODE_ENV === 'production' &&
-    process.env.VERCEL_ENV !== 'preview' &&
-    process.env.ADSENSE_ENABLED !== 'false';
   return (
     <>
       <StructuredData
@@ -101,13 +97,6 @@ export default async function GuidePage({ params }: PageProps<'/[locale]/guide'>
           <a href={`/${locale}/privacy`}>{copy.privacy}</a>
         </footer>
       </main>
-      {adsEnabled ? (
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9152190009267204"
-          crossOrigin="anonymous"
-        />
-      ) : null}
     </>
   );
 }

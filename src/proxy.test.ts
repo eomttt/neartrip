@@ -65,7 +65,6 @@ describe('브라우저 선호 언어로 접속', () => {
     ['/ko/privacy', false],
     ['/en/privacy', false],
     ['/api/config', false],
-    ['/ads.txt', false],
     ['/robots.txt', false],
     ['/sitemap.xml', false],
     ['/_next/static/chunks/app.js', false],

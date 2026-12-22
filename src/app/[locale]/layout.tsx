@@ -7,8 +7,6 @@ import { isLocale, locales } from '@/common/i18n/locale';
 import { QueryProvider } from '@/common/react-query/components/QueryProvider';
 import { homeMetadata, pageMetadata, siteOrigin } from '@/common/seo/site-metadata';
 
-const adsenseClientId = 'ca-pub-9152190009267204';
-
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#245d46' };
 
 export function generateStaticParams() {
@@ -23,7 +21,6 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
     metadataBase: new URL(siteOrigin),
     applicationName: 'neartrip',
     verification: { google: 'Zz-agMVeFOlHDY0QZ4oSsv6f1Vv-vDMamA8i0daryQg' },
-    other: { 'google-adsense-account': adsenseClientId },
     robots: process.env.VERCEL_ENV === 'preview' ? { index: false, follow: false } : undefined,
     icons: { icon: '/favicon.svg' },
   };
